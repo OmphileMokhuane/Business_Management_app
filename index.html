@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Management</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+</head>
+<body>
+    <div class="app-container">
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h1 class="app-title">Business Management</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link active" data-page="dashboard">Dashboard</a></li>
+                <li><a href="#" class="nav-link" data-page="pumps">Pumps</a></li>
+                <li><a href="#" class="nav-link" data-page="clients">Clients</a></li>
+                <li><a href="#" class="nav-link" data-page="quotations">Quotations</a></li>
+                <li><a href="#" class="nav-link" data-page="invoices">Invoices</a></li>
+                <li><a href="#" class="nav-link" data-page="reports">Reports</a></li>
+                <li><a href="#" class="nav-link" data-page="settings">Settings</a></li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <header class="content-header">
+                <h2 id="page-title">Dashboard</h2>
+                <div class="header-actions">
+                    <button class="btn btn-primary" id="add-new-btn">Add New</button>
+                </div>
+            </header>
+
+            <div class="content-body" id="content-body">
+                <!-- Dynamic content will be loaded here based on the selected page -->
+            </div>
+
+            <!-- Modal container -->
+             <div id="modal-container"></div>
+        </main>
+    </div>
+</body>
+</html>
