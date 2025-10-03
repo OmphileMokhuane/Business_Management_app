@@ -1,0 +1,58 @@
+{
+  "name": "business_management_app",
+  "productName": "business_management_app",
+  "version": "1.0.0",
+  "description": "My Electron application description",
+  "main": ".webpack/main",
+  "scripts": {
+    "start": "electron-forge start",
+    "package": "electron-forge package",
+    "make": "electron-forge make",
+    "publish": "electron-forge publish",
+    "lint": "echo \"No linting configured\""
+  },
+  "keywords": [],
+  "author": {
+    "name": "Omphile Mokhuane",
+    "email": "mokhuaneomphile@gmail.com"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@electron-forge/cli": "^7.9.0",
+    "@electron-forge/maker-deb": "^7.9.0",
+    "@electron-forge/maker-rpm": "^7.9.0",
+    "@electron-forge/maker-squirrel": "^7.9.0",
+    "@electron-forge/maker-zip": "^7.9.0",
+    "@electron-forge/plugin-auto-unpack-natives": "^7.9.0",
+    "@electron-forge/plugin-fuses": "^7.9.0",
+    "@electron-forge/plugin-webpack": "^7.9.0",
+    "@electron/fuses": "^1.8.0",
+    "@vercel/webpack-asset-relocator-loader": "^1.7.3",
+    "css-loader": "^6.11.0",
+    "electron": "38.2.0",
+    "node-loader": "^2.1.0",
+    "style-loader": "^3.3.4",
+    "@types/react": "19.1.16",
+    "@types/react-dom": "19.1.9",
+    "@types/node": "24.6.1",
+    "tailwindcss": "^4.1.9",
+    "typescript": "5.9.3",
+    "postcss": "8.5.6"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "electron-squirrel-startup": "^1.0.1",
+    "fs": "0.0.1-security",
+    "next": "15.5.4",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "lucide-react": "0.544.0",
+    "tailwind-merge": "3.3.1",
+    "tailwindcss-animate": "1.0.7",
+    "pdfkit": "^0.15.0",
+    "animejs": "^3.2.2",
+    "chart.js": "^4.4.1"
+  }
+}

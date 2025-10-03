@@ -1,0 +1,90 @@
+[
+  {
+    "id": "1001",
+    "source": "Anglo Platinum",
+    "dateArrived": "2024-01-15",
+    "dateStripped": "2024-01-18",
+    "damagedParts": [
+      "Impeller",
+      "Mechanical Seal",
+      "Bearing Housing"
+    ],
+    "datePartsOrdered": "2024-01-20",
+    "dateRepaired": "2024-02-05",
+    "dateDelivered": "2024-02-08"
+  },
+  {
+    "id": "1002",
+    "source": "Impala Platinum",
+    "dateArrived": "2024-02-10",
+    "dateStripped": "2024-02-12",
+    "damagedParts": [
+      "Shaft",
+      "Wear Ring"
+    ],
+    "datePartsOrdered": "2024-02-15",
+    "dateRepaired": "2024-03-01",
+    "dateDelivered": null
+  },
+  {
+    "id": "1003",
+    "source": "Lonmin",
+    "dateArrived": "2024-03-05",
+    "dateStripped": "2024-03-08",
+    "damagedParts": [
+      "Impeller",
+      "Volute Casing",
+      "Coupling"
+    ],
+    "datePartsOrdered": null,
+    "dateRepaired": null,
+    "dateDelivered": null
+  },
+  {
+    "id": "1004",
+    "source": "Northam Platinum",
+    "dateArrived": "2024-03-20",
+    "dateStripped": "2025-10-01",
+    "damagedParts": [
+      "Impeller",
+      "Bearings",
+      "Seals"
+    ],
+    "datePartsOrdered": null,
+    "dateRepaired": null,
+    "dateDelivered": null
+  },
+  {
+    "id": "1005",
+    "source": "Anglo Platinum",
+    "dateArrived": "2024-04-01",
+    "dateStripped": "2024-04-03",
+    "damagedParts": [
+      "Bearing",
+      "Seal Assembly"
+    ],
+    "datePartsOrdered": "2024-04-05",
+    "dateRepaired": null,
+    "dateDelivered": null
+  },
+  {
+    "id": "1006",
+    "source": "Royal Bafokeng",
+    "dateArrived": null,
+    "dateStripped": null,
+    "damagedParts": [],
+    "datePartsOrdered": null,
+    "dateRepaired": null,
+    "dateDelivered": null
+  },
+  {
+    "id": "1759307565275",
+    "source": "Mofele - 11kw",
+    "dateArrived": "2025-10-01",
+    "dateStripped": null,
+    "damagedParts": [],
+    "datePartsOrdered": null,
+    "dateRepaired": null,
+    "dateDelivered": null
+  }
+]

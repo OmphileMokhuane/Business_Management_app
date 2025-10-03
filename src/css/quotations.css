@@ -1,0 +1,496 @@
+/* Quotations Page - Specific Styles */
+
+/* Removed duplicate common styles, using common.css instead */
+
+/* Quotation-specific page container */
+.quotations-page {
+  padding: 32px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Quotation-specific header */
+.quotations-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.quotations-header h2 {
+  color: #0f172a;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.quotation-count {
+  background: #eff6ff;
+  color: #3b82f6;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Quotation-specific controls */
+.quotations-controls {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+/* Quotations Table */
+.quotations-table-container {
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.quotations-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  color: #334155;
+}
+
+.quotations-table thead {
+  background: #f1f5f9;
+}
+
+.quotations-table th,
+.quotations-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  vertical-align: top;
+}
+
+.quotations-table th {
+  font-size: 13px;
+  font-weight: 700;
+  color: #0f172a;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.quotations-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+.quotations-table td strong {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.quotations-table td .btn {
+  padding: 6px 10px;
+  font-size: 13px;
+  margin-right: 6px;
+}
+
+.quotations-table td .btn i {
+  margin: 0;
+}
+
+/* Quotation-specific empty state */
+.no-quotations {
+  text-align: center;
+  padding: 80px 24px;
+  color: #64748b;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px dashed #cbd5e1;
+}
+
+.no-quotations i {
+  font-size: 64px;
+  color: #cbd5e1;
+  margin-bottom: 20px;
+}
+
+.no-quotations h3 {
+  font-size: 24px;
+  color: #475569;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.no-quotations p {
+  font-size: 16px;
+  color: #94a3b8;
+}
+
+/* Quotation Form */
+.quotation-form {
+  padding: 24px;
+}
+
+/* Adding complete styles for quotation form, items, and modals */
+#quotation-form {
+  padding: 24px;
+}
+
+#quotation-form .form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+#quotation-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#quotation-form .form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+#quotation-form .form-group input,
+#quotation-form .form-group select,
+#quotation-form .form-group textarea {
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.2s ease;
+  background: #ffffff;
+}
+
+#quotation-form .form-group input:focus,
+#quotation-form .form-group select:focus,
+#quotation-form .form-group textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px #eff6ff;
+}
+
+#quotation-form .form-group input[type="checkbox"] {
+  width: auto;
+  margin-right: 8px;
+}
+
+/* Quotation Items Section */
+.items-section {
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #e2e8f0;
+}
+
+.items-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.items-header h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.items-header h3 i {
+  color: #3b82f6;
+}
+
+#items-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.item-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr auto;
+  gap: 12px;
+  align-items: center;
+  padding: 16px;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.item-row input {
+  padding: 10px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.2s ease;
+  background: #ffffff;
+}
+
+.item-row input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px #eff6ff;
+}
+
+.item-row .item-amount {
+  font-weight: 600;
+  color: #0f172a;
+  font-size: 14px;
+  padding: 0 8px;
+}
+
+.item-row .remove-item-btn {
+  padding: 8px;
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+}
+
+.item-row .remove-item-btn:hover {
+  background: #fecaca;
+}
+
+/* Totals Section */
+.totals-section {
+  margin-top: 24px;
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  font-size: 15px;
+  color: #475569;
+}
+
+.total-row label {
+  font-weight: 500;
+  color: #64748b;
+}
+
+.total-row span {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.total-row.grand-total {
+  border-top: 2px solid #cbd5e1;
+  margin-top: 10px;
+  padding-top: 16px;
+  font-size: 18px;
+}
+
+.total-row.grand-total label,
+.total-row.grand-total span {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* Form Actions */
+#quotation-form .form-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+  margin-top: 24px;
+}
+
+/* Quotation View Modal */
+.quotation-view-modal {
+  max-width: 700px;
+}
+
+.quotation-view {
+  padding: 24px;
+}
+
+.quotation-info {
+  margin-bottom: 24px;
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  font-size: 14px;
+}
+
+.info-row label {
+  font-weight: 600;
+  color: #64748b;
+}
+
+.info-row span {
+  color: #0f172a;
+  font-weight: 500;
+}
+
+.quotation-items {
+  margin-bottom: 24px;
+}
+
+.quotation-items h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 16px;
+}
+
+.quotation-items table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.quotation-items table thead {
+  background: #f1f5f9;
+}
+
+.quotation-items table th,
+.quotation-items table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.quotation-items table th {
+  font-size: 12px;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.quotation-items table td {
+  color: #0f172a;
+}
+
+.quotation-totals {
+  padding: 20px;
+  background: #f8fafc;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+/* Modal Actions */
+.modal-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  padding: 20px 24px;
+  border-top: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+/* Company Details Modal */
+.company-details-modal {
+  max-width: 600px;
+}
+
+#company-details-form {
+  padding: 24px;
+}
+
+#company-details-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+#company-details-form .form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #475569;
+}
+
+#company-details-form .form-group input,
+#company-details-form .form-group textarea {
+  padding: 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  transition: all 0.2s ease;
+  background: #ffffff;
+}
+
+#company-details-form .form-group input:focus,
+#company-details-form .form-group textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px #eff6ff;
+}
+
+#company-details-form .form-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+#company-details-form .form-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+  margin-top: 24px;
+}
+
+/* Responsive Design - Quotation Specific */
+@media (max-width: 768px) {
+  .item-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .item-row .remove-item-btn {
+    width: 100%;
+    height: 40px;
+  }
+
+  #quotation-form .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .quotation-modal {
+    max-width: 95%;
+  }
+
+  #company-details-form .form-row {
+    grid-template-columns: 1fr;
+  }
+}

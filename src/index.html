@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Management</title>
+
+    <!-- Content Security Policy -->
+    <!-- Updated CSP to allow Chart.js and anime.js -->
+    <meta http-equiv="Content-Security-Policy" content="
+        default-src 'self';
+        script-src 'self' 'unsafe-inline' 'unsafe-eval' https://kit.fontawesome.com https://cdn.jsdelivr.net;
+        style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://ka-f.fontawesome.com;
+        font-src 'self' data: https://ka-f.fontawesome.com;
+        img-src 'self' data:;
+        connect-src 'self' https://ka-f.fontawesome.com;
+    ">
+
+    <script src="https://kit.fontawesome.com/ae709c9a3a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Simplified sidebar structure to match original working version -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="app-title">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <span>Business Management</span>
+                </div>
+                <button class="sidebar-toggle" id="sidebar-toggle" aria-label="Toggle sidebar">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+            </div>
+            
+            <ul class="nav-menu">
+                <li class="active">
+                    <a href="#" class="nav-link" data-page="dashboard" data-tooltip="Dashboard">
+                        <i class="fa-solid fa-chart-simple"></i>
+                        <span class="nav-text">Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="nav-link" data-page="pumps" data-tooltip="Pumps">
+                        <i class="fa-solid fa-pump"></i>
+                        <span class="nav-text">Pumps</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="nav-link" data-page="clients" data-tooltip="Clients">
+                        <i class="fa-solid fa-users"></i>
+                        <span class="nav-text">Clients</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="nav-link" data-page="quotations" data-tooltip="Quotations">
+                        <i class="fa-solid fa-file-invoice"></i>
+                        <span class="nav-text">Quotations</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="nav-link" data-page="invoices" data-tooltip="Invoices">
+                        <i class="fa-solid fa-file-invoice-dollar"></i>
+                        <span class="nav-text">Invoices</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="#" class="nav-link" data-page="reports" data-tooltip="Reports">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <span class="nav-text">Reports</span>
+                    </a>
+                </li>
+            </ul>
+
+            <!-- Removed logout section since app has no login functionality -->
+            <div class="account-section">
+                <ul class="account-menu">
+                    <li>
+                        <a href="#" class="nav-link" data-page="settings" data-tooltip="Settings">
+                            <i class="fa-solid fa-gear"></i>
+                            <span class="nav-text">Settings</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <div class="content-body" id="content-body">
+                <!-- Dynamic content will be loaded here based on the selected page -->
+            </div>
+        </main>
+
+        <!-- Sidebar overlay for mobile -->
+        <div class="sidebar-overlay" id="sidebar-overlay"></div>
+        <!-- Modal root for dynamic modals -->
+        <div id="modal-root"></div>
+    </div>
+</body>
+</html>
